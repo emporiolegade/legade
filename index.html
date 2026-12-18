@@ -194,7 +194,6 @@
             <div class="hidden md:flex space-x-8 items-center">
                 <a href="#home" class="nav-link text-sm font-bold tracking-widest uppercase text-white hover:text-olive-300 transition-colors">Início</a>
                 <a href="#products" class="nav-link text-sm font-bold tracking-widest uppercase text-white hover:text-olive-300 transition-colors">Produtos</a>
-                <a href="catalogo.html" class="nav-link text-sm font-bold tracking-widest uppercase text-gold-400 hover:text-white transition-colors border-b border-transparent hover:border-gold-400">Catálogo Online</a>
                 <a href="#experience" class="nav-link text-sm font-bold tracking-widest uppercase text-white hover:text-olive-300 transition-colors">Experiências</a>
                 <a href="#reservas" class="nav-link text-sm font-bold tracking-widest uppercase text-white hover:text-olive-300 transition-colors">Reservas</a>
                 <a href="#contact" class="px-6 py-2 border border-white text-white text-sm uppercase tracking-widest hover:bg-olive-600 hover:border-olive-600 transition-all duration-300" id="nav-btn">
@@ -216,7 +215,6 @@
             
             <a href="#home" class="mobile-link text-3xl font-serif text-white hover:text-olive-300 transition-colors">Início</a>
             <a href="#products" class="mobile-link text-3xl font-serif text-white hover:text-olive-300 transition-colors">Seleção</a>
-            <a href="catalogo.html" class="mobile-link text-3xl font-serif text-gold-400 hover:text-white transition-colors font-bold">Catálogo Completo</a>
             <a href="#experience" class="mobile-link text-3xl font-serif text-white hover:text-olive-300 transition-colors">Experiências</a>
             <a href="#reservas" class="mobile-link text-3xl font-serif text-white hover:text-olive-300 transition-colors">Reservas</a>
             <a href="#contact" class="mobile-link text-3xl font-serif text-white hover:text-olive-300 transition-colors">Contato</a>
@@ -230,13 +228,6 @@
 
     <!-- Floating Buttons Container -->
     <div id="floating-buttons" class="fixed bottom-6 right-6 z-40 flex flex-col gap-4 items-center">
-        <!-- Floating Cart Button (Novo) -->
-        <a id="cart-float" href="catalogo.html?openCart=true" class="bg-olive-900 hover:bg-olive-800 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 hover:scale-110 hidden relative group">
-            <i class="fas fa-shopping-bag text-2xl"></i>
-            <span id="index-cart-count" class="absolute -top-1 -right-1 bg-red-600 text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center border-2 border-white">0</span>
-            <span class="absolute right-16 bg-white text-olive-900 text-xs font-bold py-1 px-3 rounded shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">Ver Carrinho</span>
-        </a>
-
         <!-- Floating WhatsApp Button -->
         <a id="whatsapp-float" href="https://wa.me/558581835251" target="_blank" class="bg-[#25D366] hover:bg-[#20ba5a] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 hover:scale-110 whatsapp-pulse group" aria-label="Fale conosco no WhatsApp">
             <i class="fab fa-whatsapp text-3xl group-hover:rotate-12 transition-transform duration-300"></i>
@@ -257,9 +248,6 @@
             <div class="flex flex-col md:flex-row gap-4 justify-center">
                 <a href="#contact" class="px-8 py-4 bg-transparent border border-white text-white uppercase tracking-widest text-sm hover:bg-white hover:text-olive-900 transition-all duration-300 font-bold">
                     Fale Conosco
-                </a>
-                <a href="catalogo.html" class="px-8 py-4 bg-olive-600 border border-olive-600 text-white uppercase tracking-widest text-sm hover:bg-olive-500 hover:border-olive-500 transition-all duration-300 font-bold shadow-lg hover:shadow-olive-500/50">
-                    <i class="fas fa-shopping-bag mr-2"></i> Ver Catálogo
                 </a>
             </div>
         </div>
@@ -323,107 +311,89 @@
                     <!-- Set Original -->
                     <div class="flex gap-6 md:gap-8 px-4 pr-10 md:pr-12">
                         <!-- Item 1: Vinhos -->
-                        <a href="catalogo.html?categoria=vinhos" class="group relative overflow-hidden cursor-pointer h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
+                        <div class="group relative overflow-hidden h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
                             <img src="imagens/vinho.png" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Vinhos">
                             <div class="absolute inset-0 bg-black/30 group-hover:bg-olive-900/60 transition-all duration-500 flex flex-col items-center justify-center opacity-100 group-hover:opacity-100">
                                 <h3 class="text-white font-serif text-2xl italic mb-2 text-center px-4">Vinhos Selecionados</h3>
-                                <span class="text-white/80 uppercase text-xs tracking-widest border-b border-transparent group-hover:border-white transition-colors">Ver Produtos</span>
                             </div>
-                        </a>
+                        </div>
                         
                         <!-- Item 2: Azeites -->
-                        <a href="catalogo.html?categoria=azeites" class="group relative overflow-hidden cursor-pointer h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
+                        <div class="group relative overflow-hidden h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
                             <img src="imagens/azeite.jpeg" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Azeites">
                             <div class="absolute inset-0 bg-black/30 group-hover:bg-olive-900/60 transition-all duration-500 flex flex-col items-center justify-center opacity-100 group-hover:opacity-100">
                                 <h3 class="text-white font-serif text-2xl italic mb-2 text-center px-4">Azeites</h3>
-                                <span class="text-white/80 uppercase text-xs tracking-widest border-b border-transparent group-hover:border-white transition-colors">Ver Produtos</span>
                             </div>
-                        </a>
+                        </div>
 
                         <!-- Item 3: Caldas -->
-                        <a href="catalogo.html?categoria=caldas" class="group relative overflow-hidden cursor-pointer h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
+                        <div class="group relative overflow-hidden h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
                             <img src="imagens/caldasemel.jpeg" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Caldas">
                             <div class="absolute inset-0 bg-black/30 group-hover:bg-olive-900/60 transition-all duration-500 flex flex-col items-center justify-center opacity-100 group-hover:opacity-100">
                                 <h3 class="text-white font-serif text-2xl italic mb-2 text-center px-4">Caldas & Mel</h3>
-                                <span class="text-white/80 uppercase text-xs tracking-widest border-b border-transparent group-hover:border-white transition-colors">Ver Produtos</span>
                             </div>
-                        </a>
+                        </div>
 
-                         <!-- Item 4: Temperos -->
-                         <a href="catalogo.html?categoria=temperos" class="group relative overflow-hidden cursor-pointer h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
+                        <!-- Item 4: Temperos -->
+                        <div class="group relative overflow-hidden h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
                             <img src="imagens/temperosespeciais.jpeg" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Temperos">
                             <div class="absolute inset-0 bg-black/30 group-hover:bg-olive-900/60 transition-all duration-500 flex flex-col items-center justify-center opacity-100 group-hover:opacity-100">
                                 <h3 class="text-white font-serif text-2xl italic mb-2 text-center px-4">Temperos Especiais</h3>
-                                <span class="text-white/80 uppercase text-xs tracking-widest border-b border-transparent group-hover:border-white transition-colors">Ver Produtos</span>
                             </div>
-                        </a>
+                        </div>
 
                         <!-- Item 5: Queijos -->
-                        <a href="catalogo.html?categoria=queijos" class="group relative overflow-hidden cursor-pointer h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
+                        <div class="group relative overflow-hidden h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
                             <img src="imagens/queijos.png" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Queijos">
                             <div class="absolute inset-0 bg-black/30 group-hover:bg-olive-900/60 transition-all duration-500 flex flex-col items-center justify-center opacity-100 group-hover:opacity-100">
                                 <h3 class="text-white font-serif text-2xl italic mb-2 text-center px-4">Queijos Premiados</h3>
-                                <span class="text-white/80 uppercase text-xs tracking-widest border-b border-transparent group-hover:border-white transition-colors">Ver Produtos</span>
                             </div>
-                        </a>
+                        </div>
                     </div>
 
                     <!-- Set Duplicado (Exatamente Igual ao de cima) -->
                     <div class="flex gap-6 md:gap-8 px-4 pr-10 md:pr-12" aria-hidden="true">
-                         <!-- Item 1: Vinhos -->
-                         <a href="catalogo.html?categoria=vinhos" class="group relative overflow-hidden cursor-pointer h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
+                        <!-- Item 1: Vinhos -->
+                        <div class="group relative overflow-hidden h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
                             <img src="imagens/vinho.png" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Vinhos">
                             <div class="absolute inset-0 bg-black/30 group-hover:bg-olive-900/60 transition-all duration-500 flex flex-col items-center justify-center opacity-100 group-hover:opacity-100">
                                 <h3 class="text-white font-serif text-2xl italic mb-2 text-center px-4">Vinhos Selecionados</h3>
-                                <span class="text-white/80 uppercase text-xs tracking-widest border-b border-transparent group-hover:border-white transition-colors">Ver Produtos</span>
                             </div>
-                        </a>
+                        </div>
                         
                         <!-- Item 2: Azeites -->
-                        <a href="catalogo.html?categoria=azeites" class="group relative overflow-hidden cursor-pointer h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
+                        <div class="group relative overflow-hidden h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
                             <img src="imagens/azeite.jpeg" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Azeites">
                             <div class="absolute inset-0 bg-black/30 group-hover:bg-olive-900/60 transition-all duration-500 flex flex-col items-center justify-center opacity-100 group-hover:opacity-100">
                                 <h3 class="text-white font-serif text-2xl italic mb-2 text-center px-4">Azeites</h3>
-                                <span class="text-white/80 uppercase text-xs tracking-widest border-b border-transparent group-hover:border-white transition-colors">Ver Produtos</span>
                             </div>
-                        </a>
+                        </div>
 
                         <!-- Item 3: Caldas -->
-                        <a href="catalogo.html?categoria=caldas" class="group relative overflow-hidden cursor-pointer h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
+                        <div class="group relative overflow-hidden h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
                             <img src="imagens/caldasemel.jpeg" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Caldas">
                             <div class="absolute inset-0 bg-black/30 group-hover:bg-olive-900/60 transition-all duration-500 flex flex-col items-center justify-center opacity-100 group-hover:opacity-100">
                                 <h3 class="text-white font-serif text-2xl italic mb-2 text-center px-4">Caldas & Mel</h3>
-                                <span class="text-white/80 uppercase text-xs tracking-widest border-b border-transparent group-hover:border-white transition-colors">Ver Produtos</span>
                             </div>
-                        </a>
+                        </div>
 
-                         <!-- Item 4: Temperos -->
-                         <a href="catalogo.html?categoria=temperos" class="group relative overflow-hidden cursor-pointer h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
+                        <!-- Item 4: Temperos -->
+                        <div class="group relative overflow-hidden h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
                             <img src="imagens/temperosespeciais.jpeg" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Temperos">
                             <div class="absolute inset-0 bg-black/30 group-hover:bg-olive-900/60 transition-all duration-500 flex flex-col items-center justify-center opacity-100 group-hover:opacity-100">
                                 <h3 class="text-white font-serif text-2xl italic mb-2 text-center px-4">Temperos Especiais</h3>
-                                <span class="text-white/80 uppercase text-xs tracking-widest border-b border-transparent group-hover:border-white transition-colors">Ver Produtos</span>
                             </div>
-                        </a>
+                        </div>
 
                         <!-- Item 5: Queijos -->
-                        <a href="catalogo.html?categoria=queijos" class="group relative overflow-hidden cursor-pointer h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
+                        <div class="group relative overflow-hidden h-[400px] md:h-[450px] min-w-[85vw] md:min-w-[320px] w-[85vw] md:w-[320px] flex-shrink-0 rounded-sm shadow-lg block">
                             <img src="imagens/queijos.png" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Queijos">
                             <div class="absolute inset-0 bg-black/30 group-hover:bg-olive-900/60 transition-all duration-500 flex flex-col items-center justify-center opacity-100 group-hover:opacity-100">
                                 <h3 class="text-white font-serif text-2xl italic mb-2 text-center px-4">Queijos Premiados</h3>
-                                <span class="text-white/80 uppercase text-xs tracking-widest border-b border-transparent group-hover:border-white transition-colors">Ver Produtos</span>
                             </div>
-                        </a>
+                        </div>
                     </div>
                 </div>
-            </div>
-
-            <!-- Botão de Catálogo Reposicionado e Estilizado -->
-            <div class="text-center mt-12 reveal">
-                <a href="catalogo.html" class="inline-flex items-center gap-3 text-olive-900 font-serif text-xl italic hover:text-olive-600 transition-colors group">
-                    <span class="border-b border-olive-900 group-hover:border-olive-600 pb-1">Conferir o Catálogo Completo</span>
-                    <i class="fas fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
-                </a>
             </div>
         </div>
     </section>
@@ -628,29 +598,7 @@
 
             const reveals = document.querySelectorAll('.reveal');
             reveals.forEach(el => observer.observe(el));
-            
-            // Check cart status on load
-            updateIndexCartCount();
         });
-        
-        // Listen for storage changes to update cart count even if changed in another tab
-        window.addEventListener('storage', () => {
-             updateIndexCartCount();
-        });
-
-        function updateIndexCartCount() {
-            const cart = JSON.parse(localStorage.getItem('legade_cart')) || [];
-            const count = cart.reduce((sum, item) => sum + item.qty, 0);
-            const badge = document.getElementById('index-cart-count');
-            const btn = document.getElementById('cart-float');
-            
-            if(count > 0) {
-                btn.classList.remove('hidden');
-                badge.textContent = count;
-            } else {
-                btn.classList.add('hidden');
-            }
-        }
 
         const navbar = document.getElementById('navbar');
         const navLogo = document.getElementById('nav-logo');
